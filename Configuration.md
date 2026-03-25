@@ -10,7 +10,7 @@ You can change the WAV file to another one, but it needs to have the same filena
 If you check this setting, all newly found outputs are written to the default.ini file  
 and all games use the commands from the default.ini file.
 
-Notes:
+**Notes:**
 * The settings are saved in the OutputHooker.ini file.
 * If you want to disable Multi-Threading you need to set the value to false in the OutputHooker.ini file.  
   (After changing the Multi-Threading setting, you need to restart the application!)
