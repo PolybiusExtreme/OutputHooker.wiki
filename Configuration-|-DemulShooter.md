@@ -24,4 +24,5 @@ You will need to go into your Windows Firewall settings and unblock them.
 
 * Troubleshooting: If the connection fails, a quick web search for "How to allow an app through Windows Firewall" will guide you through the steps to fix it.
 
-**Note:** If you're using a third-party antivirus software (like Bitdefender or Norton), you might need to check their specific firewall settings as well, as they often override the standard Windows Defender alerts.
+**Note:**  
+If you're using a third-party antivirus software (like Bitdefender or Norton), you might need to check their specific firewall settings as well, as they often override the standard Windows Defender alerts.
