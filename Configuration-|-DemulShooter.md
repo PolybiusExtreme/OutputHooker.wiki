@@ -12,7 +12,7 @@
 That’s it! You’re all set for **OutputHooker** to connect.
 
 ***
-## Important: Windows Firewall & Network Access
+### Important: Windows Firewall & Network Access
 The first time you launch DemulShooter after enabling network outputs, a Windows Firewall message will pop up.  
 To ensure everything works correctly, please keep the following in mind:
 
