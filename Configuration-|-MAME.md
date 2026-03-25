@@ -22,7 +22,7 @@ I recommend modifying your configuration file:
 3. Change it to windows or network.
 
 **Note:**  
-If you don't see a mame.ini file, you can create one by running mame.exe -cc in a command prompt within your MAME folder.
+If you don't see a mame.ini file, you can create one by running mame.exe -createconfig in a command prompt within your MAME folder.
 
 ***
 ### Important: Windows Firewall & Network Access
