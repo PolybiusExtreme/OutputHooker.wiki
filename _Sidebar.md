@@ -9,3 +9,4 @@
   - [FFBBlaster](https://github.com/PolybiusExtreme/OutputHooker/wiki/Configuration-%7C-FFBBlaster)
 - [Test Outputs](https://github.com/PolybiusExtreme/OutputHooker/wiki/Test-Outputs)
 - [Script Editor](https://github.com/PolybiusExtreme/OutputHooker/wiki/Script-Editor)
+  - [Commands](https://github.com/PolybiusExtreme/OutputHooker/wiki/Script-Editor-%7C-Commands)
