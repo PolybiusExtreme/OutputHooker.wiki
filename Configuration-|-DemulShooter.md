@@ -1,13 +1,13 @@
 1. Launch DemulShooter_GUI.exe.
 
-2. In the "Page selection:" dropdown menu at the top, select "Outputs".
+2. In the "Page selection:" drop-down menu at the top, select "Outputs".
 
 3. Check the "Enable Outputs" box (at the top).
 
 4. You can choose between "Window Messages output" and "Network Outputs".  
    (**OutputHooker** supports both methods)
 
-4. Click "Save Config" at the bottom and confirm the pop-up message.
+5. Click "Save Config" at the bottom and confirm the pop-up message.
 
 That’s it! You’re all set for **OutputHooker** to connect.
 
