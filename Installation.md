@@ -6,7 +6,7 @@
 
 4. Open the OutputHooker.exe
 
-Notes:
+**Notes:**
 * OutputHooker starts minimized in the system tray (like MAMEHooker)
 * All INI files are now in the ini folder (no MAME or SUPERMODEL subfolder needed!)
 * You only need to run the application as administrator,  
