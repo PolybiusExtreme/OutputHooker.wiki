@@ -1,1 +1,68 @@
-Under Construction...
+In **OutputHooker**, the syntax is highly dependent on placement.  
+A common point of confusion is how and when to add specific commands.
+
+The most important rule to remember is that the "Add" -> "Command" function in the menu only work if your cursor is positioned after a separator.
+
+### The Cursor Rule
+OutputHooker’s built-in "Add Command" tool is context-sensitive.  
+To use it correctly, your cursor must be located after one of these three characters:
+
+- **The Equals Sign (=):** For the very first command in a string.
+
+- **The State Break (|):** When you are defining a new command for a different value.
+
+- **The Command Break (,):** When you are adding an additional command to trigger at the same time.
+
+***
+### The "Add Command" Window
+1. To add a command in the Editor window, move the cursor just select "Add" -> "Command" in the menu.
+
+2. The "Add Command" window will pop up.
+
+3. Choose the desired function from the drop-down menu.
+
+4. Several options will appear for the function.
+
+5. Change the options/values to your liking.
+
+6. The text in the textbox (at the bottom) is the actual command.
+
+7. Click on the "Add" button and the command will be inserted at the current cursor position.
+
+***
+### The Command State (Dynamic Value): %s%
+In **OutputHooker**, a function triggers every time the output value changes (e.g., from 0 to 1, or 1 back to 0).  
+This is why the %s% flag is essential.
+
+- **The problem with static values:**  
+If you define a command like uls 1 16 1, the LED will turn on the moment the game sends a "1".  
+However, when the game sends a "0" to turn the light off, the LED stays stuck "on".
+
+- **The Solution:**  
+Use the %s% flag as a placeholder for the Current Output.
+
+  - When the game sends 0, **OutputHooker** interprets the command as uls 1 16 0 (Off).  
+  - When the game sends 1, **OutputHooker** interprets the command as uls 1 16 1 (On).
+
+**Note:**  
+You can simply insert this via the menu by selecting "Add" -> "Command State", or by typing %s% manually.
+
+***
+### The Command Break: ,
+If you need a single game event to trigger multiple hardware actions simultaneously, use the Command Break (,).
+
+**Example:** led1=uls 1 16 %s%, uls 1 18 %s%
+
+This tells **OutputHooker** to update the LEDs on both Pin 16 and Pin 18 at the exact same time whenever led1 changes.  
+You can chain as many functions as you need using commas.
+
+***
+### The State Break: |
+While %s% works for simple On/Off (0 or 1) toggles, it won't work if you need specific values, like setting the LED intensity to a value of 48.  
+For this, you use a State Break (|). This allows you to define a unique command for every possible value.
+
+**The Logic:** [Command 0 Value] | [Command 1 Value] | [Command 2 Value] ...
+
+- **Example:** led1=uli 1 16 128 | uli 1 16 255
+  - The command to the left of the bar fires when the output is 0 (Intensity 128).
+  - The command to the right of the bar fires when the output is 1 (Intensity 255).
