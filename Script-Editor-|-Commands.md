@@ -30,6 +30,15 @@ To use it correctly, your cursor must be located after one of these three charac
 7. Click on the "Add" button and the command will be inserted at the current cursor position.
 
 ***
+### Available Commands:
+ | Category | Command Name | Description | Command | Example |
+ | :--- | :--- | :--- | :---: | :--- |
+ | COM Port | COM Port - Open | Opens a specific serial COM port with defined settings | `cmo` | `cmo...` |
+ |   | COM Port - Close | Closes an active COM port | `cmc` | `cmc...` |
+ |   | COM Port - Write | Sends raw data strings to a COM port | `cmw` | `cmw...` |
+ |   | COM Port - Set Settings | Updates the baud rate, parity, data, and stop bits | `css` | `css...` |
+
+***
 ### The Command State (Dynamic Value): %s%
 In **OutputHooker**, a function triggers every time the output value changes (e.g., from 0 to 1, or 1 back to 0).  
 This is why the %s% flag is essential.
