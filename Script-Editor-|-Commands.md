@@ -31,12 +31,29 @@ To use it correctly, your cursor must be located after one of these three charac
 
 ***
 ### Available Commands:
- | Category | Command Name | Description | Command | Example |
- | :--- | :--- | :--- | :---: | :--- |
- | COM Port | COM Port - Open | Opens a specific serial COM port with defined settings | `cmo` | `cmo...` |
- |   | COM Port - Close | Closes an active COM port | `cmc` | `cmc...` |
- |   | COM Port - Write | Sends raw data strings to a COM port | `cmw` | `cmw...` |
- |   | COM Port - Set Settings | Updates the baud rate, parity, data, and stop bits | `css` | `css...` |
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | COM Port - Open | Opens a specific serial COM port with defined settings | `cmo` | `cmo 1 baud=9600_parity=N_data=8_stop=1` |
+ | COM Port - Close | Closes an active COM port | `cmc` | `cmc 1` |
+ | COM Port - Write | Sends raw data strings to a COM port | `cmw` | `cmw 1 S6M3x0M4x1` |
+ | COM Port - Set Settings | Updates the baud rate, parity, data, and stop bits | `css` | `css 1 baud=9600_parity=N_data=8_stop=1` |
+ | GUN4IR - Start Serial Mode | Activates serial communication for GUN4IR devices | `cmw` | `cmw 1 S6` |
+ | GUN4IR - Exit Serial Mode | Disables serial communication mode | `cmw` | `cmw 1 E` |
+ | GUN4IR - Input | Sets input mode (Mouse/Keyboard, Gamepad, or Hybrid) | `cmw` | `cmw 1 M0x0` |
+ | GUN4IR - Offscreen Reload | Configures reload behavior when aiming off-screen | `cmw` | `cmw 1 M1x0` |
+ | GUN4IR - Pedal | Defines the pedal function (Separate button or Reload) | `cmw` | `cmw 1 M2x0` |
+ | GUN4IR - Aspect Ratio | Switches between Fullscreen and 4:3 modes | `cmw` | `cmw 1 M3x0` |
+ | GUN4IR - Temperature Sensor | Enables or disables the internal temperature sensor | `cmw` | `cmw 1 M4x0` |
+ | GUN4IR - Auto Reload | Toggles the automatic reload feature | `cmw` | `cmw 1 M5x0` |
+ | GUN4IR - Rumble Only | Disables recoil to use rumble feedback only | `cmw` | `cmw 1 M6x0` |
+ | GUN4IR - Full Auto | Configures automatic firing modes | `cmw` | `cmw 1 M8x0` |
+ | Ultimarc - Set LED State | Turns a specific LED pin on or off | `uls` | `uls 1 1 %s%` |
+ | Ultimarc - Set LED Intensity | Adjusts the brightness (0-255) of an LED pin | `uli` | `uli 1 1 255` |
+ | Ultimarc - Kill All LEDs | Immediately turns off all LEDs on a device | `ulk` | `ulk 1` |
+ | Launch Application | Runs an external program with optional parameters | `apl` | `apl "C:\app\app.exe" "parameter" 0` |
+ | Close Application | Terminates a running process by its executable name | `apc` | `apc "app.exe"` |
+ | Play WAV Audio File | Plays a wav file from the /sounds/ directory | `ply` | `ply test.wav` |
+ | Null Command | An empty command that performs no action | `nll` | `nll` |
 
 ***
 ### The Command State (Dynamic Value): %s%
