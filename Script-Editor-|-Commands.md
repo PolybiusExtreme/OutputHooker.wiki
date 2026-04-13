@@ -49,11 +49,12 @@ To use it correctly, your cursor must be located after one of these three charac
  | GUN4IR - Full Auto | Configures automatic firing modes | `cmw` | `cmw 1 M8x0` |
  | LEDWiz - Set Pin State | Turns a specific Pin on or off | `lws` | `lws 1 1 %s%` |
  | LEDWiz - Set Power Level | Adjusts the power level of a pin | `lwp` | `lwp 1 1 48` |
- | LEDWiz - Set LED Color | Sets the color of an RGB LED | `lwc` | `lwc 1 1 48 48 48` |
+ | LEDWiz - Set RGB LED Color | Sets the color of an RGB LED | `lwc` | `lwc 1 1 48 48 48` |
  | LEDWiz - Set Pulse Rate | Sets the pulse rate of a device | `lwr` | `lwr 1 7` |
  | LEDWiz - Kill All LEDs | Immediately turns off all LEDs on a device | `lwk` | `lwk 1` |
  | Ultimarc - Set LED State | Turns a specific LED pin on or off | `uls` | `uls 1 1 %s%` |
  | Ultimarc - Set LED Intensity | Adjusts the brightness (0-255) of an LED pin | `uli` | `uli 1 1 255` |
+ | Ultimarc - Set RGB LED Color | Sets the color of an RGB LED | `ulc` | `ulc 1 1 255 255 255` |
  | Ultimarc - Kill All LEDs | Immediately turns off all LEDs on a device | `ulk` | `ulk 1` |
  | Launch Application | Runs an external program with optional parameters | `apl` | `apl "C:\app\app.exe" "parameter" 0` |
  | Close Application | Terminates a running process by its executable name | `apc` | `apc "app.exe"` |
