@@ -85,6 +85,22 @@ Use the %s% flag as a placeholder for the Current Output.
 You can simply insert this via the menu by selecting "Add" -> "Command State", or by typing %s% manually.
 
 ***
+### The COM Port Placeholder (Dynamic COM Port Assignment): %cp#%
+If you are using Serial COM Port commands, you can use custom placeholders to make your configuration more flexible and easier to maintain.  
+
+- **The Logic:**  
+Instead of hardcoding a port number (like "cmw 3 F0x1"), you can use a descriptive placeholder defined in the OutputHooker.ini file.  
+
+- **The Benefit:**  
+If your hardware setup changes (e.g., your Lightgun moves from COM3 to COM5), you only need to change the port assignment once in the OutputHooker.ini file instead of updating every single game INI file.  
+
+- **Implementation:**  
+
+  - Placeholders are stored in the OutputHooker.ini file under the COM_Ports group.  
+  - During command execution, **OutputHooker** automatically scans your command string and replaces any recognized placeholder keys with their assigned COM port numbers.  
+  - **Example:** If you define a placeholder %cp1% = 3, a command written as `cmw %cp1% F0x1` will be processed as `cmw 3 F0x1`.
+
+***
 ### The Command Break: ,
 If you need a single game event to trigger multiple hardware actions simultaneously, use the Command Break (,).
 
