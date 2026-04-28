@@ -57,6 +57,10 @@ To use it correctly, your cursor must be located after one of these three charac
  | Ultimarc - Set LED Fade Time | Adjusts the fade time (0-255) of all LEDs on a device | `ulf` | `ulf 1 255` |
  | Ultimarc - Set RGB LED Color | Sets the color of an RGB LED | `ulc` | `ulc 1 1 255 255 255` |
  | Ultimarc - Kill All LEDs | Immediately turns off all LEDs on a device | `ulk` | `ulk 1` |
+ | TCP - Connect | Establishes a connection to a TCP host on a specific socket | `tsc` | `tsc 1 127.0.0.1 12345` |
+ | TCP - Disconnect | Closes an active TCP connection on a specific socket | `tsd` | `tsd 1` |
+ | TCP - Send Command | Sends a command to a TCP socket | `tss` | `tss 1 Hello_World` |
+ | UDP - Send Command | Sends a UDP packet to a specific address and port | `udp` | `udp 1 127.0.0.1 12345 Hello_World` |
  | Launch Application | Runs an external program with optional parameters | `apl` | `apl "C:\app\app.exe" "parameter" 0` |
  | Close Application | Terminates a running process by its executable name | `apc` | `apc "app.exe"` |
  | Play WAV Audio File | Plays a wav file from the /sounds/ directory | `ply` | `ply test.wav` |
