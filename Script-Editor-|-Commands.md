@@ -54,6 +54,7 @@ To use it correctly, your cursor must be located after one of these three charac
  | LEDWiz - Kill All LEDs | Immediately turns off all LEDs on a device | `lwk` | `lwk 1` |
  | Ultimarc - Set LED State | Turns a specific LED pin on or off | `uls` | `uls 1 1 %s%` |
  | Ultimarc - Set LED Intensity | Adjusts the brightness (0-255) of an LED pin | `uli` | `uli 1 1 255` |
+ | Ultimarc - Set LED Fade Time | Adjusts the fade time (0-255) of all LEDs on a device | `ulf` | `ulf 1 255` |
  | Ultimarc - Set RGB LED Color | Sets the color of an RGB LED | `ulc` | `ulc 1 1 255 255 255` |
  | Ultimarc - Kill All LEDs | Immediately turns off all LEDs on a device | `ulk` | `ulk 1` |
  | Launch Application | Runs an external program with optional parameters | `apl` | `apl "C:\app\app.exe" "parameter" 0` |
