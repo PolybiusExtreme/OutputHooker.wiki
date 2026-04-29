@@ -84,6 +84,23 @@ To use it correctly, your cursor must be located after one of these three charac
  | GUN4IR - Full Auto | Configures automatic firing modes | `cmw` | `cmw 1 M8x0` |
  | GUN4IR - In-Game Feedback | Sets in-game feedback (Recoil, Rumble or LED) | `cmw` | `cmw 1 F0x1` |
 
+**OpenFIRE Lightgun:**
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | OpenFIRE - Open COM Port | Opens a specific serial COM port with defined settings | `cmo` | `cmo 1 baud=9600_parity=N_data=8_stop=1` |
+ | OpenFIRE - Close COM Port | Closes an active COM port | `cmc` | `cmc 1` |
+ | OpenFIRE - Start Serial Mode | Activates serial communication for OpenFIRE devices | `cmw` | `cmw 1 S6` |
+ | OpenFIRE - Exit Serial Mode | Disables serial communication mode | `cmw` | `cmw 1 E` |
+ | OpenFIRE - Input Mode | Sets input mode (Mouse/Keyboard, Joystick, or Hybrid) | `cmw` | `cmw 1 M0x0` |
+ | OpenFIRE - Offscreen Reload | Configures reload behavior when aiming off-screen | `cmw` | `cmw 1 M1x0` |
+ | OpenFIRE - Pedal Mode | Defines the pedal function (Separate button or mouse button) | `cmw` | `cmw 1 M2x0` |
+ | OpenFIRE - Aspect Ratio | Switches between Fullscreen and 4:3 modes | `cmw` | `cmw 1 M3x0` |
+ | OpenFIRE - Rumble Only | Disables recoil to use rumble feedback only | `cmw` | `cmw 1 M6x0` |
+ | OpenFIRE - Full Auto | Configures automatic firing modes | `cmw` | `cmw 1 M8x0` |
+ | OpenFIRE - Display Mode | Defines the display function (Life Only, Ammo Only,...) | `cmw` | `cmw 1 MDx1` |
+ | OpenFIRE - Pulse Override | Configures pulse length | `cmw` | `cmw 1 R0x1x100` |
+ | OpenFIRE - In-Game Feedback | Sets in-game feedback (Recoil, Rumble or LED) | `cmw` | `cmw 1 F0x1` |
+
 **LEDWiz:**
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
