@@ -89,6 +89,34 @@
 
 ***
 
+### Retro Shooter Reaper Lightgun:
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | RS Reaper - Open COM Port | Opens a specific serial COM port with defined settings | `cmo` | `cmo 1 baud=115200_parity=N_data=8_stop=1` |
+ | RS Reaper - Close COM Port | Closes an active COM port | `cmc` | `cmc 1` |
+ | RS Reaper - Start Serial Mode | Activates serial communication for Reaper devices | `cmw` | `cmw 1 ZS` |
+ | RS Reaper - Exit Serial Mode | Disables serial communication mode | `cmw` | `cmw 1 ZX` |
+ | RS Reaper - Input Mode | Sets input mode (Mouse/Keyboard or Joystick) | `cmw` | `cmw 1 ZM` |
+ | RS Reaper - Offscreen Reload | Configures reload behavior when aiming off-screen | `cmw` | `cmw 1 ZA` |
+ | RS Reaper - Aspect Ratio | Switches between Fullscreen and 4:3 modes | `cmw` | `cmw 1 ZW` |
+ | RS Reaper - LED Auto Control | Enables LED automatic control | `cmw` | `cmw 1 ZR` |
+ | RS Reaper - In-Game Feedback | Sets in-game feedback (Recoil/LEDs or Rumble) | `cmw` | `cmw 1 Z%s%` |
+
+***
+
+### X-Gunner Lightgun:
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | X-Gunner - Open COM Port | Opens a specific serial COM port with defined settings | `cmo` | `cmo 1 baud=9600_parity=N_data=8_stop=1` |
+ | X-Gunner - Close COM Port | Closes an active COM port | `cmc` | `cmc 1` |
+ | X-Gunner - Start Serial Mode | Activates serial communication for X-Gunner devices | `cmw` | `cmw 1 S6` |
+ | X-Gunner - Exit Serial Mode | Disables serial communication mode | `cmw` | `cmw 1 E` |
+ | X-Gunner - Input Mode | Sets input mode (Mouse/Keyboard or Joystick) | `cmw` | `cmw 1 G` |
+ | X-Gunner - Aspect Ratio | Switches between Fullscreen and 4:3 modes | `cmw` | `cmw 1 V` |
+ | X-Gunner - In-Game Feedback | Sets in-game feedback (Recoil or Rumble) | `cmw` | `cmw 1 F0` |
+
+***
+
 ### LEDWiz:
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
