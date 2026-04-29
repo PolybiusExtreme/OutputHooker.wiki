@@ -11,3 +11,4 @@
 - [Script Editor](https://github.com/PolybiusExtreme/OutputHooker/wiki/Script-Editor)
   - [Commands](https://github.com/PolybiusExtreme/OutputHooker/wiki/Script-Editor-%7C-Commands)
   - [KeyStates](https://github.com/PolybiusExtreme/OutputHooker/wiki/Script-Editor-%7C-KeyStates)
+- [Command Line Interface](https://github.com/PolybiusExtreme/OutputHooker/wiki/Command-Line-Interface)
