@@ -49,11 +49,23 @@ To use it correctly, your cursor must be located after one of these three charac
  | Blamcon - Exit Serial Mode | Disables serial communication mode | `cmw` | `cmw 1 ES` |
  | Blamcon - Input Mode | Sets input mode (Mouse/Keyboard or Joystick) | `cmw` | `cmw 1 CM.0.0` |
  | Blamcon - Offscreen Reload | Configures reload behavior when aiming off-screen | `cmw` | `cmw 1 CM.1.2` |
- | Blamcon - Pedal Mode | Defines the pedal function (Assignable Key or Mouse Button) | `cmw` | `cmw 1 CM.2.0` |
+ | Blamcon - Pedal Mode | Defines the pedal function (Assignable key or mouse button) | `cmw` | `cmw 1 CM.2.0` |
  | Blamcon - Aspect Ratio | Switches between fullscreen and 4:3 modes | `cmw` | `cmw 1 CM.3.0` |
  | Blamcon - Recoil Mode | Defines the recoil function (Normal or Full Auto | `cmw` | `cmw 1 CM.8.1` |
  | Blamcon - Calibration Profile | Sets a configured calibration profile | `cmw` | `cmw 1 CM.12.0` |
  | Blamcon - In-Game Feedback | Sets in-game feedback (Recoil, Rumble or LED) | `cmw` | `cmw 1 FB.0.1` |
+
+**Fusion Lightgun:**
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | Fusion - Open COM Port | Opens a specific serial COM port with defined settings | `cmo` | `cmo 1 baud=9600_parity=N_data=8_stop=1` |
+ | Fusion - Close COM Port | Closes an active COM port | `cmc` | `cmc 1` |
+ | Fusion - Start Serial Mode | Activates serial communication for Fusion devices | `cmw` | `cmw 1 S` |
+ | Fusion - Exit Serial Mode | Disables serial communication mode | `cmw` | `cmw 1 E` |
+ | Fusion - Fire Mode | Sets fire mode (Single, Burst or Auto) | `cmw` | `cmw 1 MFx0` |
+ | Fusion - Joystick Mode | Sets joystick mode (Left Stick or Right Stick) | `cmw` | `cmw 1 XAL` |
+ | Fusion - Player Mapping | Maps the player number to the lightgun (Player 1-4) | `cmw` | `cmw 1 XR1` |
+ | Fusion - In-Game Feedback | Sets in-game feedback (Recoil, Rumble or LED) | `cmw` | `cmw 1 F0x1` |
 
 **GUN4IR Lightgun:**
  | Command Name | Description | Command | Example |
@@ -62,7 +74,7 @@ To use it correctly, your cursor must be located after one of these three charac
  | GUN4IR - Close COM Port | Closes an active COM port | `cmc` | `cmc 1` |
  | GUN4IR - Start Serial Mode | Activates serial communication for GUN4IR devices | `cmw` | `cmw 1 S6` |
  | GUN4IR - Exit Serial Mode | Disables serial communication mode | `cmw` | `cmw 1 E` |
- | GUN4IR - Input Mode | Sets input mode (Mouse/Keyboard, Gamepad, or Hybrid) | `cmw` | `cmw 1 M0x0` |
+ | GUN4IR - Input Mode | Sets input mode (Mouse/Keyboard, Joystick, or Hybrid) | `cmw` | `cmw 1 M0x0` |
  | GUN4IR - Offscreen Reload | Configures reload behavior when aiming off-screen | `cmw` | `cmw 1 M1x0` |
  | GUN4IR - Pedal Mode | Defines the pedal function (Separate button or Reload) | `cmw` | `cmw 1 M2x0` |
  | GUN4IR - Aspect Ratio | Switches between Fullscreen and 4:3 modes | `cmw` | `cmw 1 M3x0` |
