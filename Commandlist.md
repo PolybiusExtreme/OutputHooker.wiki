@@ -104,6 +104,18 @@
 
 ***
 
+### Sinden Lightgun:
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | Sinden - Connect | Connects to the Sinden TCP Server | `tsc` | `tsc 1 127.0.0.1 13000` |
+ | Sinden - Disconnect | Disconnect Sinden TCP connection | `tsd` | `tsd 1` |
+ | Sinden - In-Game Feedback | Configures recoil feedback | `tss` | `tss 1 1A` |
+ | Sinden - Set Recoil Mode | Sets recoil mode (Single, Repeat or Mixed) | `tss` | `tss 1 1D` |
+ | Sinden - Set Automatic Preset | Sets automatic preset (Default, Fast or Strong) | `tss` | `tss 1 1G` |
+ | Sinden - Set Settings | Sets lightgun settings | `tss` | `tss 1 1J1` |
+
+***
+
 ### X-Gunner Lightgun:
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
