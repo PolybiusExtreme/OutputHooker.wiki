@@ -151,6 +151,13 @@
 
 ***
 
+### Generic HID:
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | Generic HID - Send Data | Sends data to an generic USB HID device | `ghd` | `ghd 1 &H04B4 &H6870 2 &h02:&h01` |
+
+***
+
 ### Network (TCP/UDP):
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
