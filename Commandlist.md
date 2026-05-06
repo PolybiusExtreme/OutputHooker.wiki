@@ -151,6 +151,14 @@
 
 ***
 
+### Gamecontroller:
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | Force Feedback | Enables/Disables gamecontroller rumble | `ffb` | `ffb 1 %s%` |
+ | Force Feedback Advanced | Enables/Disables gamecontroller rumble with advanced settings | `ffa` | `ffa 1 %s% 65535 65535 10000` |
+
+***
+
 ### Generic HID:
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
