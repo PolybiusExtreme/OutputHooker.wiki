@@ -24,6 +24,7 @@
   - [X-Gunner Lightgun](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#x-gunner-lightgun)
   - [LEDWiz](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#ledwiz)
   - [Ultimarc](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#ultimarc)
+  - [Gamecontroller](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#gamecontroller)
   - [Generic HID](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#generic-hid)
   - [Network (TCP/UDP)](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#network-tcpudp)
   - [External Application](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#external-application)
