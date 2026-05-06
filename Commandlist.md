@@ -89,7 +89,7 @@
 
 ***
 
-### Retro Shooter Reaper Lightgun:
+### Retro Shooter RS3 Reaper Lightgun:
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
  | RS Reaper - Open COM Port | Opens a specific serial COM port with defined settings | `cmo` | `cmo 1 baud=115200_parity=N_data=8_stop=1` |
