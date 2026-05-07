@@ -22,6 +22,7 @@
   - [Retro Shooter RS3 Reaper Lightgun](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#retro-shooter-rs3-reaper-lightgun)
   - [Sinden Lightgun](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#sinden-lightgun)
   - [X-Gunner Lightgun](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#x-gunner-lightgun)
+  - [Alien Positional Gun](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#alien-positional-gun)
   - [LEDWiz](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#ledwiz)
   - [Ultimarc](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#ultimarc)
   - [Gamecontroller](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#gamecontroller)
