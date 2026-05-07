@@ -129,6 +129,15 @@
 
 ***
 
+### Alien Positional Gun:
+ | Command Name | Description | Command | Example |
+ | :--- | :--- | :---: | :--- |
+ | Alien Gun - Enable LEDs | Turns the LEDs on | `ghd` | `ghd 1 &H04B4 &H6870 8 &h04:&h00:&h00:&h00:&h00:&h00:&h00:&h00` |
+ | Alien Gun - Recoil State | Configures the recoil state | `ghd` | `ghd 1 &H04B4 &H6870 2 &h02:&h01` |
+ | Alien Gun - Digit Counter | Sets the digit counter (Ammo, Life,...) | `ghd` | `ghd 1 &H04B4 &H6870 3 &h03:&h01:&h02` |
+
+***
+
 ### LEDWiz:
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
