@@ -5,7 +5,7 @@
 3. Check the "Enable Outputs" box (at the top).
 
 4. You can choose between "Window Messages output" and "Network Outputs".  
-   (**OutputHooker** supports both methods)
+   (**OutputHooker** supports both methods, but not at the same time!)
 
 5. Click "Save Config" at the bottom and confirm the pop-up message.
 
