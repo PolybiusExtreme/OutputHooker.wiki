@@ -175,13 +175,14 @@
 
 ***
 
-### Network (TCP/UDP):
+### Network (TCP/UDP/HTTP):
  | Command Name | Description | Command | Example |
  | :--- | :--- | :---: | :--- |
  | TCP - Connect | Establishes a connection to a TCP host on a specific socket | `tsc` | `tsc 1 127.0.0.1 12345` |
  | TCP - Disconnect | Closes an active TCP connection on a specific socket | `tsd` | `tsd 1` |
  | TCP - Send Command | Sends a command to a TCP socket | `tss` | `tss 1 Hello_World` |
  | UDP - Send Command | Sends a UDP packet to a specific address and port | `udp` | `udp 1 127.0.0.1 12345 Hello_World` |
+ | HTTP POST - Send Request | Sends a HTTP POST request to a specific address | `hpr` | `hpr http://192.168.0.150/json application/json {"on":true,"bri":255}` |
 
 ***
 
