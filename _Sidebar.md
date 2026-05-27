@@ -27,7 +27,7 @@
   - [Ultimarc](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#ultimarc)
   - [Gamecontroller](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#gamecontroller)
   - [Generic HID](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#generic-hid)
-  - [Network (TCP/UDP)](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#network-tcpudp)
+  - [Network (TCP/UDP/HTTP)](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#network-tcpudphttp)
   - [External Application](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#external-application)
   - [Audio](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#audio)
   - [Miscellaneous](https://github.com/PolybiusExtreme/OutputHooker/wiki/Commandlist#miscellaneous)
